@@ -13,7 +13,7 @@
 <meta property="og:description" content="Um chalé com lareira, só para vocês dois, de frente para o lago e para o pôr do sol. Reserve pelo WhatsApp.">
 <meta property="og:url" content="https://cleusa.rkperformance.com.br/">
 <meta property="og:image" content="https://cleusa.rkperformance.com.br/media/og.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A151A'/%3E%3Cg fill='none' stroke='%23F0A64E' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M32 56V18'/%3E%3Cpath d='M10 16c8 9 16 9 22 4 6 5 14 5 22-4'/%3E%3Cpath d='M16 27c6 7 12 7 16 3 4 4 10 4 16-3'/%3E%3Cpath d='M22 37c4 5 7 5 10 2 3 3 6 3 10-2'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A151A'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%23F0A64E'%3EW%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="media/hero-poster-cel.jpg" media="(max-aspect-ratio: 4/5)">
@@ -63,7 +63,6 @@ video::-webkit-media-controls,video::-webkit-media-controls-start-playback-butto
 .topo{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px var(--lado);transition:background .5s,padding .4s,box-shadow .5s}
 .topo.solido{background:rgba(10,21,26,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding-top:12px;padding-bottom:12px;box-shadow:0 1px 0 rgba(240,166,78,.18)}
 .marca{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--creme)}
-.marca svg{width:26px;height:32px;color:var(--ambar);flex:none}
 .marca b{font-family:var(--serifa);font-weight:400;font-size:21px;letter-spacing:.01em;line-height:1;white-space:nowrap}
 .marca small{display:block;font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;opacity:.72;margin-top:5px}
 .menu{display:flex;align-items:center;gap:34px}
@@ -71,7 +70,7 @@ video::-webkit-media-controls,video::-webkit-media-controls-start-playback-butto
 .menu a:hover{opacity:1;color:var(--ambar-claro)}
 .menu .mini{opacity:1;border:1px solid rgba(240,166,78,.65);border-radius:999px;padding:10px 22px;color:var(--ambar-claro)}
 .menu .mini:hover{background:var(--ambar);color:var(--noite);border-color:var(--ambar)}
-@media (max-width:860px){.menu a:not(.mini){display:none}.menu .mini{padding:9px 16px;font-size:10.5px;letter-spacing:.14em}.topo{gap:10px}.marca{gap:9px}.marca svg{width:22px;height:28px}.marca b{font-size:19px}.marca small{display:none}}
+@media (max-width:860px){.menu a:not(.mini){display:none}.menu .mini{padding:9px 16px;font-size:10.5px;letter-spacing:.14em}.topo{gap:10px}.marca{gap:9px}.marca b{font-size:19px}.marca small{display:none}}
 
 /* ---------- botões ---------- */
 .btn{display:inline-flex;align-items:center;gap:16px;padding:9px 9px 9px 28px;border-radius:999px;border:0;cursor:pointer;background:linear-gradient(180deg,var(--ambar-claro),var(--ambar) 62%,#DD8A33);color:#1B1206;text-decoration:none;font-family:var(--serifa);font-style:italic;font-size:19px;font-weight:400;line-height:1.1;box-shadow:0 18px 44px -18px rgba(240,166,78,.75);transition:transform .35s,box-shadow .35s}
@@ -97,10 +96,6 @@ h1{font-family:var(--serifa);font-weight:300;font-size:clamp(46px,8.3vw,128px);l
 h1 em{font-weight:300;color:var(--ambar-claro);letter-spacing:-.01em}
 .sub{max-width:30em;font-size:clamp(16px,1.35vw,19px);line-height:1.5;color:rgba(243,234,219,.92);text-wrap:balance}
 .acoes{display:flex;flex-wrap:wrap;align-items:center;gap:22px 34px;margin-top:30px}
-.selo{position:absolute;right:var(--lado);bottom:clamp(84px,11vh,118px);width:148px;height:148px;color:var(--ambar-claro)}
-.selo .gira{transform-origin:50% 50%;animation:gira 30s linear infinite}
-.selo text{font-family:var(--sem);font-size:9.6px;letter-spacing:.3em;text-transform:uppercase;fill:currentColor}
-@keyframes gira{to{transform:rotate(360deg)}}
 /* capítulos do filme: um por plano, a barra enche no ritmo do corte */
 .caps{position:absolute;z-index:1;left:var(--lado);bottom:30px;display:flex;align-items:center;gap:12px;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:rgba(243,234,219,.7)}
 .caps li{display:flex;align-items:center;gap:12px}
@@ -117,8 +112,6 @@ h1 em{font-weight:300;color:var(--ambar-claro);letter-spacing:-.01em}
   .sub{font-size:16px}
   .acoes{margin-top:22px;gap:16px 26px}
   .btn{font-size:18px;padding-left:24px}
-  .selo{width:92px;height:92px;top:86px;right:18px;bottom:auto}
-  .selo text{font-size:10.4px}
   .caps{bottom:24px;gap:9px;font-size:9.5px}
   .caps li{gap:9px}
   .caps i{width:30px}
@@ -139,18 +132,10 @@ h1 em{font-weight:300;color:var(--ambar-claro);letter-spacing:-.01em}
 .porta.e::after{right:0}.porta.d::after{left:0}
 @keyframes abre-e{to{transform:translateX(-101%)}}@keyframes abre-d{to{transform:translateX(101%)}}
 .intro-marca{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;color:var(--creme);animation:some .45s ease 1.05s forwards}
-.intro-marca svg{width:76px;height:95px;color:var(--ambar)}
-.intro-marca svg path{stroke-dasharray:120;stroke-dashoffset:120;animation:traco .9s ease .1s forwards}
-.intro-marca b{font-family:var(--serifa);font-weight:300;font-size:clamp(30px,3.4vw,44px);letter-spacing:.02em;opacity:0;animation:sobe .7s ease .35s forwards}
-.intro-marca span{font-size:10px;letter-spacing:.34em;text-transform:uppercase;opacity:0;animation:sobe .7s ease .5s forwards}
-@keyframes traco{to{stroke-dashoffset:0}}@keyframes some{to{opacity:0}}
+.intro-marca b{font-family:var(--serifa);font-weight:300;font-size:clamp(30px,3.4vw,44px);letter-spacing:.02em;opacity:0;animation:sobe .7s ease .15s forwards}
+.intro-marca span{font-size:10px;letter-spacing:.34em;text-transform:uppercase;opacity:0;animation:sobe .7s ease .32s forwards}
+@keyframes some{to{opacity:0}}
 .intro.pula .porta{animation-duration:.5s;animation-delay:0s}.intro.pula .intro-marca{animation-duration:.2s;animation-delay:0s}
-
-/* ---------- letreiro ---------- */
-.letreiro{background:var(--noite);padding:26px 0 30px;overflow:hidden;white-space:nowrap}
-.faixa{display:inline-flex;will-change:transform}
-.faixa span{font-family:var(--serifa);font-style:italic;font-weight:300;font-size:clamp(22px,2.7vw,36px);color:rgba(243,234,219,.9);margin-right:44px;display:inline-flex;align-items:center;gap:44px}
-.faixa span::after{content:"";width:9px;height:9px;transform:rotate(45deg);border:1px solid var(--ambar)}
 
 /* ---------- peças comuns ---------- */
 .dentro{max-width:calc(var(--max) + 2*var(--lado));margin:0 auto;padding-left:var(--lado);padding-right:var(--lado)}
@@ -339,7 +324,6 @@ h2{font-family:var(--serifa);font-weight:300;font-size:clamp(36px,5.3vw,78px);li
 /* ---------- V · quem recebe ---------- */
 .quem{position:relative;background:var(--petroleo);padding:clamp(40px,6vw,90px) 0 clamp(70px,9vw,130px);overflow:hidden;isolation:isolate}
 .quem::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 70% at 78% 40%,rgba(240,166,78,.16),transparent 70%)}
-.quem .arau-fundo{position:absolute;left:clamp(-90px,-3vw,-30px);bottom:-40px;width:clamp(220px,26vw,400px);color:var(--ambar-claro);opacity:.14;z-index:-1}
 .quem .grade{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(30px,6vw,110px);align-items:center}
 .quem .fala{font-family:var(--serifa);font-weight:300;font-size:clamp(26px,3.2vw,48px);line-height:1.17;letter-spacing:-.012em;margin-top:26px;text-wrap:pretty}
 .quem .fala em{color:var(--ambar-claro)}
@@ -428,28 +412,12 @@ dialog::backdrop{background:rgba(5,11,14,.78);-webkit-backdrop-filter:blur(6px);
 .quem .grade{display:block}
 .quem .fala{max-width:15em;font-size:clamp(31px,4.7vw,70px);line-height:1.08}
 .quem .mais{margin-top:26px;max-width:30em;font-size:17px;color:rgba(243,234,219,.88)}
-.quem .arau-fundo{left:auto;right:clamp(-50px,5vw,110px);bottom:-30px;width:clamp(230px,33vw,500px);opacity:.17}
 .reserva .pouco{margin-top:24px;max-width:30em;font-size:15px;color:rgba(243,234,219,.84);text-shadow:0 2px 18px rgba(10,21,26,.9)}
 </style>
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="arau" viewBox="0 0 64 80">
-    <g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
-      <path vector-effect="non-scaling-stroke" d="M32 78V20"/>
-      <path vector-effect="non-scaling-stroke" d="M32 24C24 31 12 29 5 15"/><path vector-effect="non-scaling-stroke" d="M32 24C40 31 52 29 59 15"/>
-      <path vector-effect="non-scaling-stroke" d="M32 35C26 41 17 39 12 28"/><path vector-effect="non-scaling-stroke" d="M32 35C38 41 47 39 52 28"/>
-      <path vector-effect="non-scaling-stroke" d="M32 46C28 51 22 49 19 41"/><path vector-effect="non-scaling-stroke" d="M32 46C36 51 42 49 45 41"/>
-      <path vector-effect="non-scaling-stroke" d="M32 20C29 17 26 13 25 8"/><path vector-effect="non-scaling-stroke" d="M32 20C35 17 38 13 39 8"/>
-    </g>
-    <g fill="currentColor"><circle cx="5" cy="14" r="2.3"/><circle cx="59" cy="14" r="2.3"/><circle cx="12" cy="27" r="2.1"/><circle cx="52" cy="27" r="2.1"/><circle cx="19" cy="40" r="1.9"/><circle cx="45" cy="40" r="1.9"/><circle cx="25" cy="7" r="1.9"/><circle cx="39" cy="7" r="1.9"/></g>
-  </symbol>
-  <symbol id="arau-linha" viewBox="0 0 64 80">
-    <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round">
-      <path vector-effect="non-scaling-stroke" d="M32 80V20M32 24C24 31 12 29 5 15M32 24C40 31 52 29 59 15M32 35C26 41 17 39 12 28M32 35C38 41 47 39 52 28M32 46C28 51 22 49 19 41M32 46C36 51 42 49 45 41M32 20C29 17 26 13 25 8M32 20C35 17 38 13 39 8M32 29C27 34 18 34 9 22M32 29C37 34 46 34 55 22M32 40C28 45 21 45 15 35M32 40C36 45 43 45 49 35"/>
-    </g>
-  </symbol>
   <symbol id="seta" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="zap" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
 </svg>
@@ -459,7 +427,6 @@ dialog::backdrop{background:rgba(5,11,14,.78);-webkit-backdrop-filter:blur(6px);
 <div class="portas" id="portas" aria-hidden="true">
   <div class="porta e"></div><div class="porta d"></div>
   <div class="intro-marca">
-    <svg viewBox="0 0 64 80"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M32 78V20"/><path d="M32 24C24 31 12 29 5 15"/><path d="M32 24C40 31 52 29 59 15"/><path d="M32 35C26 41 17 39 12 28"/><path d="M32 35C38 41 47 39 52 28"/><path d="M32 46C28 51 22 49 19 41"/><path d="M32 46C36 51 42 49 45 41"/><path d="M32 20C29 17 26 13 25 8"/><path d="M32 20C35 17 38 13 39 8"/></g></svg>
     <b>Refúgio Wolski</b>
     <span>chalés em Prudentópolis</span>
   </div>
@@ -467,7 +434,6 @@ dialog::backdrop{background:rgba(5,11,14,.78);-webkit-backdrop-filter:blur(6px);
 
 <header class="topo" id="topo">
   <a class="marca" href="#inicio" aria-label="Refúgio Wolski, início">
-    <svg aria-hidden="true"><use href="#arau"/></svg>
     <span><b>Refúgio Wolski</b><small>chalés em Prudentópolis</small></span>
   </a>
   <nav class="menu" aria-label="Seções">
@@ -537,17 +503,7 @@ dialog::backdrop{background:rgba(5,11,14,.78);-webkit-backdrop-filter:blur(6px);
       <a class="lk" href="#chale">Conhecer o chalé</a>
     </div>
   </div>
-
-  <div class="selo" aria-hidden="true">
-    <svg viewBox="0 0 150 150">
-      <defs><path id="circ" d="M75 75m-59 0a59 59 0 1 1 118 0a59 59 0 1 1-118 0"/></defs>
-      <g class="gira"><text><textPath href="#circ" textLength="366">chalés para casal · prudentópolis · paraná ·</textPath></text></g>
-      <use href="#arau" x="54" y="46" width="42" height="52"/>
-    </svg>
-  </div>
 </section>
-
-<div class="letreiro" aria-hidden="true"><div class="faixa" id="faixa"></div></div>
 
 <div class="vira claro" aria-hidden="true"></div>
 
@@ -740,7 +696,6 @@ dialog::backdrop{background:rgba(5,11,14,.78);-webkit-backdrop-filter:blur(6px);
 
 <!-- V · QUEM RECEBE -->
 <section class="quem escura" id="quem">
-  <svg class="arau-fundo" viewBox="0 0 64 80" aria-hidden="true"><use href="#arau-linha"/></svg>
   <div class="dentro">
     <div class="grade">
       <div>
@@ -847,7 +802,6 @@ dialog::backdrop{background:rgba(5,11,14,.78);-webkit-backdrop-filter:blur(6px);
 <footer class="fim">
   <div class="dentro">
     <a class="marca" href="#inicio">
-      <svg aria-hidden="true"><use href="#arau"/></svg>
       <span><b>Refúgio Wolski</b><small>chalés em Prudentópolis, PR</small></span>
     </a>
     <p>As imagens dos chalés são ilustrativas. Foto do Salto São Francisco: Carlos Eduardo Chagas Pereira, Wikimedia Commons, CC BY-SA 4.0.</p>
@@ -872,7 +826,6 @@ dialog::backdrop{background:rgba(5,11,14,.78);-webkit-backdrop-filter:blur(6px);
   var WHATS='';   /* WhatsApp de reservas com DDI e DDD, só dígitos (ex.: 5542999990000). Vazio = o botão mostra a mensagem num aviso */
   var NOME='Refúgio Wolski';
   var MAX_HOSPEDES=6;
-  var LETREIRO=['lareira a lenha','parede de vidro para o lago','pôr do sol no deck','reserva direta pelo WhatsApp','a 67 km de Guarapuava','a 203 km de Curitiba','mais de 100 cachoeiras por perto'];
 
   var OLA='Olá! Gostaria de reservar um chalé no '+NOME+'.',PEDE='Podem me informar as datas disponíveis e o valor?';
   var zap=function(msg){return 'https://wa.me/'+WHATS+'?text='+encodeURIComponent(msg)};
@@ -890,23 +843,6 @@ dialog::backdrop{background:rgba(5,11,14,.78);-webkit-backdrop-filter:blur(6px);
     var t=setTimeout(fim,2400);
     var pula=function(){raiz.classList.add('pula');clearTimeout(t);setTimeout(fim,560)};
     ['wheel','touchstart','keydown','mousedown'].forEach(function(e){addEventListener(e,pula,{once:true,passive:true})});
-  }
-
-  /* letreiro: movido por tempo (px por segundo), não depende de animação CSS */
-  var faixa=q('#faixa');
-  if(faixa){
-    var html=LETREIRO.map(function(t){return '<span>'+t+'</span>'}).join('');
-    faixa.innerHTML=html+html+html+html;
-    var x=0,ant=0,larg=0;
-    var mede=function(){larg=faixa.scrollWidth/4};
-    mede();addEventListener('resize',mede);
-    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(mede);
-    requestAnimationFrame(function passo(agora){
-      var dt=ant?Math.min(agora-ant,80):16;ant=agora;
-      x-=dt*0.045;if(larg&&-x>=larg)x+=larg;
-      faixa.style.transform='translate3d('+x.toFixed(1)+'px,0,0)';
-      requestAnimationFrame(passo);
-    });
   }
 
   /* entrada das seções e contagem dos números */
